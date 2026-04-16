@@ -23,6 +23,7 @@ h1 {
     color: darkblue;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     text-align: center;
+     text-decoration:none;
 }
 .menulist{
     margin-left: 100px;
@@ -39,16 +40,16 @@ h1 {
     margin: auto;
     border: 5px solid blue;
 }
+
 h4{ 
     color:darkblue;
     text-align: center;
-    text-decoration: none;
     font-size: x-large;
     
 }
 #parrah{
-    text-align:center;
-}
+    text-align:center;}
+
 .logo2{ 
     margin: auto;
     display: block;
@@ -60,3 +61,4 @@ footer{
     background-color:darksalmon;
     text-align: center;
 }
+a {text-decoration: none !important;}
